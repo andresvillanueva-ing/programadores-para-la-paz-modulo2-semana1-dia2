@@ -19,3 +19,12 @@ En tu respuesta menciona al menos dos de estas ideas:
 - cultura de paz
 
 Respuesta:
+
+Una plataforma comunitaria necesita consultar información del servidor
+y enviar propuestas desde la página web porque permite la participación 
+ciudadana de una forma organizada. Al consultar datos, las personas 
+tienen acceso a la información necesaria para conocer lo que ocurre en 
+la comunidad, y al enviar propuestas pueden aportar ideas y soluciones.
+Además, una buena comunicación clara y la recepción de propuestas ayudan 
+a fortalecer la confianza comunitaria, ya que los usuarios pueden informarse, 
+participar y expresar sus opiniones de manera responsable, reduciendo la desinformación.

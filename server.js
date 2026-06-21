@@ -7,11 +7,11 @@ app.use(express.text())
 app.use(express.static("public"))
 
 app.get("/api/campania", (req, res) => {
-  res.send("Campaña: comunicación clara, convivencia digital y participación ciudadana.")
+  res.send("inicio de Campaña: comunicación clara, convivencia digital y participación ciudadana.")
 })
 
 app.get("/api/avisos", (req, res) => {
-  res.send("Aviso comunitario: verifica la fuente, confirma la fecha y usa lenguaje respetuoso.")
+  res.send("Aviso comunitario: verifica la fuente, confirma la fecha y usa lenguaje respetuoso, pasos importantes antes de compartir información.")
 })
 
 app.post("/api/propuestas", (req, res) => {
